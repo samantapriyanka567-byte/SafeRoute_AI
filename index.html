@@ -1,0 +1,69 @@
+<!DOCTYPE html>  
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SafeRoute AI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header">
+  <h1>🛡️ SafeRoute AI</h1>
+  <p>Ultra Smart Safety Navigation</p>
+</div>
+
+<div class="container">
+
+  <!-- LEFT -->
+  <div class="panel">
+    <div class="card">
+      <button onclick="getLocation()">📍 Use My Location</button>
+
+      <input id="destinationInput" placeholder="Enter destination or use voice">
+      <button onclick="setDestination()">🎯 Set Destination</button>
+      <button onclick="startVoice()">🎤 Voice Assistant</button>
+
+      <!-- NEW FEATURES -->
+      <label>
+        <input type="checkbox" id="avoidToll"> 🚫 Avoid Toll
+      </label>
+
+      <button onclick="showNearbyPlaces()">📍 Show Nearby Places</button>
+
+      <p id="routeSafety"></p>
+    </div>
+
+    <div class="card">
+      <h3>🚨 Events</h3>
+      <ul id="alerts"></ul>
+    </div>
+  </div>
+
+  <!-- MAP -->
+  <div id="map"></div>
+
+  <!-- RIGHT -->
+  <div class="panel">
+    <div class="card">
+      <h3>🤖 AI Assistant</h3>
+
+      <div id="chatBox"></div>
+
+      <div class="chat">
+        <input id="chatInput" placeholder="Ask about route">
+        <button onclick="sendMessage()">Send</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

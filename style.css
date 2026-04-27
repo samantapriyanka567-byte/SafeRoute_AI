@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #0f172a;
+  color: white;
+  transition: 0.3s;
+}
+
+body.night {
+  background: #09133c;
+  filter: brightness(0.6);
+}
+
+.header {
+  text-align: center;
+  padding: 20px;
+  background: #150f6fe6;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.panel {
+  width: 260px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+#map {
+  flex: 1;
+  height: 520px;
+  border-radius: 12px;
+}
+
+button, input {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  background: rgb(118, 229, 229);
+  cursor: pointer;
+}
+
+#chatBox {
+  height: 200px;
+  overflow-y: auto;
+}
+
+.chat {
+  display: flex;
+  gap: 10px;
+}
+label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
